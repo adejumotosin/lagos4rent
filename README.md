@@ -1,6 +1,10 @@
-# Lagos4Rent Real Estate
+# Lagos4Rent
 
-Production-ready website and admin CMS for Lagos4Rent.
+Rental website and admin workflow for a Lagos rental service and developing marketplace.
+
+## Project scope and role
+
+I am building Lagos4Rent around clearer total move-in costs, reliable property information and more accountable agent interactions. My work includes defining the renter and agent journeys, testing registration and listing submission, reviewing the admin workflow and prioritising fixes from what I find. The site is an evolving product, with its public listings and admin tools already available.
 
 ## Live deployment
 
@@ -21,6 +25,10 @@ Production-ready website and admin CMS for Lagos4Rent.
 - Responsive UI
 - Nigerian naira formatting
 - SEO metadata, sitemap and robots rules
+
+## Product status and roadmap
+
+The current release supports property discovery, enquiries and listing administration. Roommate matching, renter and agent trust profiles, and partner-led rent financing are proposed future features; they are not available in the current site. This distinction is part of the product scope and should be clear to renters and partners.
 
 ## Backend
 
